@@ -2,4 +2,5 @@
 
 ### FAQ
 
-🚧 under construction
+New questions are added to the FAQs when appropriate,
+or incorporated directly into the existing documentation.
