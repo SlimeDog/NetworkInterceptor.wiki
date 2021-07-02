@@ -2,4 +2,6 @@
 
 ### Futures
 
-🚧 under construction
+No additional **NetworkInterceptor** functionality is planned at present, but ideas are always welcome.
+
+Feature requests may be created on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/issues).
