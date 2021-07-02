@@ -2,4 +2,6 @@
 
 ### Localization
 
-🚧 under construction
+**NetworkInterceptor** contains no player-facing messages.
+
+Message customization may be supported in future, if warranted.
