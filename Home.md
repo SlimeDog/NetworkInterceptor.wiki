@@ -2,7 +2,21 @@
 
 ### Overview
 
-🚧 under construction
+## Take control of your network traffic
+NetworkInterceptor detects and (optionally) blocks outgoing network connections that you might choose not to allow. Examples of the network connections it can detect:​
+- Generally required:
+  - player authentication (Mojang)
+- Generally good:
+  - server version check (Minecraft variants: Paper, Spigot, etc.)
+  - plugin version check
+  - bStats
+  - PlaceholderAPI
+- Generally not so good:
+  - plugin auto-download and install
+  - plugin arbitrary code download and execute
+  - plugin private data reporting
+
+NetworkInterceptor installs a custom security manager into the Java runtime environment which logs and (optionally) blocks outgoing network connections. This allows server administrators easily to monitor the nature of connections made by plugins, and if they desire, prevent them.
 
 <!--
 # NetworkInterceptor was conceived when FQDNs (fully-qualified domain names) were
