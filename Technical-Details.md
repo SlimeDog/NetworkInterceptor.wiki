@@ -12,8 +12,8 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td></tr>
-<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Paper 1.17-3164 </td></tr>
-<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Spigot 1.17-71 </td></tr>
+<tr><td> 2021-07-xx </td><td> 16.0.1 </td><td> Paper 1.17-3164 </td></tr>
+<tr><td> 2021-07-xx </td><td> 16.0.1 </td><td> Spigot 1.17-71 </td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
