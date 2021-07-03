@@ -18,6 +18,7 @@ NetworkInterceptor detects and (optionally) blocks outgoing network connections 
 
 NetworkInterceptor installs a custom security manager into the Java runtime environment which logs and (optionally) blocks outgoing network connections. This allows server administrators easily to monitor the nature of connections made by plugins, and if they desire, prevent them.
 
+:warning: Compatibility issue: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager. **AAC** disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the security manager enabled, but connection detection is greatly reduced.
 <!--
 # NetworkInterceptor was conceived when FQDNs (fully-qualified domain names) were
 # sufficient to define a network connection target. Times have changed. Today,
