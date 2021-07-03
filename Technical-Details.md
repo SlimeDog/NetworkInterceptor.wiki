@@ -12,20 +12,23 @@ None
 
 None
 
-### Certification platforms for NetworkInterceptor 2.0.0
+### Certification platforms for NetworkInterceptor 2.0.0 on Spigot
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td></tr>
+<tr><td> pending </td><td> 16.0.1 </td><td> Spigot 1.17-71 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.16.5 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.15.2 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.14.4 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.13.2 </td></tr>
+</table>
+
+### Certification platforms for NetworkInterceptor 2.0.0 on Paper
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td></tr>
 <tr><td> pending </td><td> 16.0.1 </td><td> Paper 1.17-3167 </td></tr>
-<tr><td> pending </td><td> 16.0.1 </td><td> Spigot 1.17-71 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Paper 1.16.5 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Spigot 1.16.5 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Paper 1.15.2 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Spigot 1.15.2 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Paper 1.14.4 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Spigot 1.14.4 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Paper 1.13.2 </td></tr>
-<tr><td> pending </td><td> 11.0.10 </td><td> Spigot 1.13.2 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Paper 1.16.5 </td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
