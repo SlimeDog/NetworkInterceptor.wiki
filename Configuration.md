@@ -2,4 +2,32 @@
 
 ### Configuration
 
-🚧 under construction
+The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml).
+
+The configuration options may be changed to reflect your preferences
+<table>
+<tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
+<tr><td> methods </td><td> security-manager<br>proxy-selector </td><td> Either or both may be selected. Both are recommended. </td></tr>
+<tr><td> bstats-enable </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in the bStats/config.yml. </td></tr>
+<tr><td> mode </td><td> deny </td><td> Allow or deny (block) specified connection targets. </td></tr>
+<tr><td> logging.enabled </td><td> true </td><td> Log connection intercepts and blocks. </td></tr>
+<tr><td> logging.include-traces </td><td> true </td><td> Include stack traces in the console log. Stack traces are always include in the log file. </td></tr>
+<tr><td> logging.mode </td><td> console </td><td> console, file, or all </td></tr>
+<tr><td> blocking.enabled </td><td> false </td><td> In deny mode, block connections to listed targets. In allow mode, block connections to unlisted targets. </td></tr>
+<tr><td> mapping.enabled </td><td> true </td><td> Map IP addresses to preceding FQDN within the configured time. </td></tr>
+<tr><td> mapping.timer </td><td> 1000 </td><td> Time in milliseconds for mapping to occur. </td></tr>
+<tr><td> trusted-plugins </td><td> none </td><td> List plugins whose connections should be trusted. </td></tr>
+<tr><td> targets </td><td> none </td><td> In deny mode, the list of targets that will be blocked. In allow mode, the list of targets that will be allowed. </td></tr>
+</table>
+
+**Recommendation**: Save a backup of the file before you change it.
+
+### How to
+
+* Edit <u>_plugins/NetworkInterceptor/config.yml_</u> to suit your preferences.
+* Reload **NetworkInterceptor** or restart the server.
+
+The configuration file must contain [valid YAML](http://www.yamllint.com).
+
+&#128681; YAML errors in the configuration will cause **NetworkInterceptor** to revert to defaults.
+Errors will be logged to the console on server start-up or plugin reload.
