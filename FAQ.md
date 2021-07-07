@@ -5,4 +5,4 @@ or incorporated directly into the existing documentation.
 
 ### Are there an incompatibilities with other plugins?
 
-:warning: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager. **AAC** disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the security manager enabled, but connection detection is greatly reduced.
+:warning: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager, and disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the security manager enabled, but connection detection is greatly reduced.
