@@ -31,3 +31,21 @@ The configuration file must contain [valid YAML](http://www.yamllint.com).
 
 &#128681; YAML errors in the configuration will cause **NetworkInterceptor** to revert to defaults.
 Errors will be logged to the console on server start-up or plugin reload.
+
+### Use case #1: Allow plugin update checks
+We would like to allow plugins to check for updates. We can configure NetworkInterceptor to allow connections to api.spigotmc.org. For example:
+```
+mode: allow
+blocking:
+  enabled: true
+targets:
+  - 'api.spigotmc.org'
+```
+### Use case #2: Deny plugin update checks"]We developed an offline plugin update checker. We do not want plugins to perform update checks from the running server. Unfortunately, all of them do not offer configuration options to disable the checks. We can configure NetworkInterceptor to deny connections to api.spigotmc.org. For example:
+```
+mode: deny
+blocking:
+  enabled: true
+targets:
+  - 'api.spigotmc.org'
+```
