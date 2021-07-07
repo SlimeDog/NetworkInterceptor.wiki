@@ -2,13 +2,9 @@
 
 ### Compatibility issue
 
-:warning: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager. **AAC** disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the security manager enabled, but connection detection is greatly reduced.
+:warning: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager, and disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
 
 ### Dependencies
-
-None
-
-### Soft dependencies
 
 None
 
@@ -16,18 +12,18 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td></tr>
-<tr><td> pending </td><td> 16.0.1 </td><td> Spigot 1.17-3167 </td></tr>
+<tr><td> pending </td><td> 16.0.1 </td><td> Spigot 1.17-3170 </td></tr>
 <tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.16.5-3096 </td></tr>
-<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.15.2 </td></tr>
-<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.14.4 </td></tr>
-<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.13.2 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.15.2-2703 </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.14.4-2502-b </td></tr>
+<tr><td> pending </td><td> 11.0.11 </td><td> Spigot 1.13.2-2148-c </td></tr>
 </table>
 
 ### Certification platforms for NetworkInterceptor 2.0.0 on Paper
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td></tr>
-<tr><td> pending </td><td> 16.0.1 </td><td> Paper 1.17-71 </td></tr>
+<tr><td> pending </td><td> 16.0.1 </td><td> Paper 1.17-79 </td></tr>
 <tr><td> pending </td><td> 11.0.11 </td><td> Paper 1.16.5-776 </td></tr>
 </table>
 
