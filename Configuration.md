@@ -2,6 +2,15 @@
 
 ### Configuration
 
+&#128681; If upgrading from NetworkInterceptor 1.0, significant configuration changes are required.
+<table>
+<tr><td><b>old 1.0 node&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>new node&nbsp;&nbsp;&nbsp;&nbsp;</b></td></tr>
+<tr><td> block </td><td> blocking </td></tr>
+<tr><td> block.mode: blacklist </td><td> mode: deny </td></tr>
+<tr><td> block.mode: whitelist </td><td> mode: allow </td></tr>
+<tr><td> block.list </td><td> targets </td></tr>
+</table>
+
 The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml).
 
 The configuration options may be changed to reflect your preferences
