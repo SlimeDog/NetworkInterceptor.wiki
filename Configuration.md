@@ -50,7 +50,8 @@ blocking:
 targets:
   - 'api.spigotmc.org'
 ```
-### Use case #2: Deny plugin update checks"]We developed an offline plugin update checker. We do not want plugins to perform update checks from the running server. Unfortunately, all of them do not offer configuration options to disable the checks. We can configure NetworkInterceptor to deny connections to api.spigotmc.org. For example:
+### Use case #2: Deny plugin update checks
+We developed an offline plugin update checker. We do not want plugins to perform update checks from the running server. Unfortunately, all of them do not offer configuration options to disable the checks. We can configure NetworkInterceptor to deny connections to api.spigotmc.org. For example:
 ```
 mode: deny
 blocking:
