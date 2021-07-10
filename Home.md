@@ -46,22 +46,6 @@ NetworkInterceptor installs a custom security manager into the Java runtime envi
 
 ***
 
-### Bonus script
-
-This script summarizes log entries. As written, it must be run in the main server directory. Feel free to modify it to suit your needs.
-
-#### Linux
-```
-INTERCEPT_LOG_FILE="plugins/NetworkInterceptor/intercept.log"
-grep --text -e 'Current .* version:' ${INTERCEPT_LOG_FILE}
-grep --text -e Intercepted -e Blocked ${INTERCEPT_LOG_FILE} | sed -e 's/.*Intercepted/Intercepted/' -e 's/.*Blocked/Blocked/' | sort -u
-```
-
-#### Windows
-Please provide an equivalent script for Windows. We will publish it here, with thanks and credit.
-
-***
-
 ### Version Support
 **NetworkInterceptor 2.0.0** is certified for **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, and **1.17.x**; and **Paper** **1.16.5** and **1.17.x**.
 
@@ -87,3 +71,19 @@ Data collection may be disabled in the configuration, or generally in the **bSta
 
 We appreciate these usage statistics, and hope that you will leave them enabled.
 All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/NetworkInterceptor/11822)**.
+
+***
+
+### Bonus script
+
+This script summarizes log entries. As written, it must be run in the main server directory. Feel free to modify it to suit your needs.
+
+#### Linux
+```
+INTERCEPT_LOG_FILE="plugins/NetworkInterceptor/intercept.log"
+grep --text -e 'Current .* version:' ${INTERCEPT_LOG_FILE}
+grep --text -e Intercepted -e Blocked ${INTERCEPT_LOG_FILE} | sed -e 's/.*Intercepted/Intercepted/' -e 's/.*Blocked/Blocked/' | sort -u
+```
+
+#### Windows
+Please provide an equivalent script for Windows. We will publish it here, with thanks and credit.
