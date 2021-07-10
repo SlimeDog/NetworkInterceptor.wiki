@@ -8,25 +8,16 @@
 
 None
 
-### Certification platforms for NetworkInterceptor 2.0.0 on Spigot
+### Certification platforms for NetworkInterceptor 2.0.0
 
 <table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td></tr>
-<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> Spigot 1.17.1-3172 </td></tr>
-<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> Spigot 1.17-3170 </td></tr>
-<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> Spigot 1.16.5-3096 </td></tr>
-<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> Spigot 1.15.2-2703 </td></tr>
-<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> Spigot 1.14.4-2502-b </td></tr>
-<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> Spigot 1.13.2-2148-c </td></tr>
-</table>
-
-### Certification platforms for NetworkInterceptor 2.0.0 on Paper
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </b></td></tr>
-<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> Paper 1.17.1-90 </td></tr>
-<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> Paper 1.17-79 </td></tr>
-<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> Paper 1.16.5-776 </td></tr>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> 1.17.1-3172 </td><td> 1.17.1-90 </td></tr>
+<tr><td> 2021-07-07 </td><td> 16.0.1 </td><td> 1.17-3170 </td><td> 1.17.1-90 </td></tr>
+<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.16.5-3096 </td><td> 1.16.5-776 </td></tr>
+<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.15.2-2703 </td></tr>
+<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.14.4-2502-b </td></tr>
+<tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.13.2-2148-c </td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
