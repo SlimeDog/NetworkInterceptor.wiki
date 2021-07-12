@@ -15,13 +15,14 @@ The [current default configuration file](https://github.com/SlimeDog/NetworkInte
 
 The configuration options may be changed to reflect your preferences
 <table>
-<tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
+<tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
 <tr><td> methods </td><td> security-manager<br>proxy-selector </td><td> Either or both may be selected. Both are recommended. </td></tr>
 <tr><td> enable-metrics </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in the bStats/config.yml. </td></tr>
 <tr><td> mode </td><td> deny </td><td> Allow or deny (block) specified connection targets. </td></tr>
 <tr><td> logging.enabled </td><td> true </td><td> Log connection intercepts and blocks. </td></tr>
 <tr><td> logging.include-traces </td><td> true </td><td> Include stack traces in the console log. Stack traces are always include in the log file. </td></tr>
 <tr><td> logging.mode </td><td> console </td><td> console, file, or all </td></tr>
+<tr><td> logging.truncate-file-on-start </td><td> true </td><td> Truncate the intercept log on server start-up </td></tr>
 <tr><td> blocking.enabled </td><td> false </td><td> In deny mode, block connections to listed targets. In allow mode, block connections to unlisted targets. </td></tr>
 <tr><td> mapping.enabled </td><td> true </td><td> Map IP addresses to preceding FQDN within the configured time. </td></tr>
 <tr><td> mapping.timer </td><td> 1000 </td><td> Time in milliseconds for mapping to occur. </td></tr>
