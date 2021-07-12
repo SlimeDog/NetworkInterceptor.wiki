@@ -22,7 +22,7 @@ The configuration options may be changed to reflect your preferences
 <tr><td> logging.enabled </td><td> true </td><td> Log connection intercepts and blocks. </td></tr>
 <tr><td> logging.include-traces </td><td> true </td><td> Include stack traces in the console log. Stack traces are always include in the log file. </td></tr>
 <tr><td> logging.mode </td><td> console </td><td> console, file, or all </td></tr>
-<tr><td> logging.truncate-file-on-start </td><td> true </td><td> Truncate the intercept log on server start-up </td></tr>
+<tr><td> logging.truncate-file-on-start </td><td> true </td><td> Truncate the intercept log on server start-up or plugin reload </td></tr>
 <tr><td> blocking.enabled </td><td> false </td><td> In deny mode, block connections to listed targets. In allow mode, block connections to unlisted targets. </td></tr>
 <tr><td> mapping.enabled </td><td> true </td><td> Map IP addresses to preceding FQDN within the configured time. </td></tr>
 <tr><td> mapping.timer </td><td> 1000 </td><td> Time in milliseconds for mapping to occur. </td></tr>
