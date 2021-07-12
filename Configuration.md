@@ -11,7 +11,7 @@
 <tr><td> block.list </td><td> targets </td></tr>
 </table>
 
-The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml).
+The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml). Sample configuration files are provided for allow mode and deny mode.
 
 The configuration options may be changed to reflect your preferences
 <table>
