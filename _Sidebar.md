@@ -2,6 +2,7 @@
 ▪ [How It Works](https://github.com/SlimeDog/NetworkInterceptor/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/NetworkInterceptor/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration)<br>
+&nbsp;&nbsp; ▫ [change log 2.0.0 to 3.0.0](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-2.0.0-to-3.0.0)<br>
 &nbsp;&nbsp; ▫ [change log 1.0 to 2.0.0](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-1.0-to-2.0.0)<br>
 ▪ [Localization](https://github.com/SlimeDog/NetworkInterceptor/wiki/Localization)<br>
 ▪ [Commands & Perms](https://github.com/SlimeDog/NetworkInterceptor/wiki/Commands)<br><!-- 
