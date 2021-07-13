@@ -48,8 +48,8 @@ NetworkInterceptor installs a custom security manager into the Java runtime envi
 
 ### Version Support
 **NetworkInterceptor 2.0.0** is certified for
-- **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, and **1.17.x**
-- **Paper** **1.16.5** and **1.17.x**
+- **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
+- **Paper** **1.16.5**, **1.17.x**
 <!--
 - **BungeeCord** **1594**
 - **Waterfall** **1.17-444**
