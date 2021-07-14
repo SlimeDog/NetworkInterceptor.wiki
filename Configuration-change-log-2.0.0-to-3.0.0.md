@@ -2,6 +2,10 @@
 
 ⚠️ These changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
 
+<table>
+<tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
+<tr><td> logging.truncate-file-on-start </td><td> true </td><td> Truncate the intercept log on server start-up &#128681; Added in 3.0.0 </td></tr>
+</table>
 
 ### config.yml / sample-deny-yml
 ```
