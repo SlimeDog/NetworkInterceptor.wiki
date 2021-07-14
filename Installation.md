@@ -2,7 +2,7 @@
 
 ### Installation
 
-&#128681; If upgrading from NetworkInterceptor 1.0, significant configuration changes are required. See [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration) for details.
+⚠️ If upgrading from NetworkInterceptor 1.0, significant configuration changes are required. See [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration) for details.
 
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
 
