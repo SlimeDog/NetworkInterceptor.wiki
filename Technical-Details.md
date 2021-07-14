@@ -8,6 +8,17 @@
 
 None
 
+<!--
+### Certification platforms for NetworkInterceptor 3.0.0
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td></tr>
+<tr><td> 2021-07-xx </td><td> 16.0.1 </td><td> 1.17.1-3172 </td><td> 1.17.1-90 </td><td><b>1595</b></td><td><b>445</b></td></tr>
+</table>
+
+&#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
+-->
+
 ### Certification platforms for NetworkInterceptor 2.0.0
 
 <table>
