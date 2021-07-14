@@ -3,6 +3,13 @@
 ⚠️ If upgrading from NetworkInterceptor 1.0 to 2.0.0, significant configuration changes are required.
 These changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
 
+<table>
+<tr><td><b>old 1.0 node&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>new 2.0.0 node&nbsp;&nbsp;&nbsp;&nbsp;</b></td></tr>
+<tr><td> block </td><td> blocking </td></tr>
+<tr><td> block.mode: blacklist </td><td> mode: deny </td></tr>
+<tr><td> block.mode: whitelist </td><td> mode: allow </td></tr>
+<tr><td> block.list </td><td> targets </td></tr>
+</table>
 
 ### config.yml
 ```
