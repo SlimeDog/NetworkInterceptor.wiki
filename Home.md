@@ -55,6 +55,8 @@ NetworkInterceptor installs a custom security manager into the Java runtime envi
 - **Waterfall** **1.17-444**
 -->
 
+See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
+
 **NetworkInterceptor** may or may not work on previous Spigot releases or other non-Spigot variants.
 
 &#128681; Only certified releases are supported.
