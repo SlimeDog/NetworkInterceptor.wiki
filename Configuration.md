@@ -14,7 +14,8 @@ The [current default configuration file](https://github.com/SlimeDog/NetworkInte
 The configuration options may be changed to reflect your preferences
 <table>
 <tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
-<tr><td> methods </td><td> security-manager<br>proxy-selector </td><td> Either or both may be selected. Both are recommended. </td></tr>
+<tr><td> methods </td><td> security-manager<br>proxy-selector </td><td> Either or both may be enabled. Both are recommended.<br>
+⚠️ The proxy-selector method does not detect as many connection attempts as the security-manager method. For best results, the security-manager method should be enabled.</td></tr>
 <tr><td> enable-metrics </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in the bStats/config.yml. </td></tr>
 <tr><td> mode </td><td> deny </td><td> Allow or deny (block) specified connection targets. </td></tr>
 <tr><td> logging.enabled </td><td> true </td><td> Log connection intercepts and blocks. </td></tr>
