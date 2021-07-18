@@ -16,7 +16,7 @@ NetworkInterceptor detects and (optionally) blocks outgoing network connections 
   - plugin arbitrary code download and execute
   - plugin private data reporting
 
-NetworkInterceptor installs a custom security manager into the Java runtime environment which logs and (optionally) blocks outgoing network connections. This allows server administrators easily to monitor the nature of connections made by plugins, and if they desire, prevent them.
+NetworkInterceptor installs a custom security manager and a custom proxy selector into the Java runtime environment which logs and (optionally) blocks outgoing network connections. This allows server administrators easily to monitor the nature of connections made by plugins, and if they desire, prevent them.
 
 ⚠️ The proxy-selector method does not detect as many connection attempts as the security-manager method. For best results, the security-manager method should be enabled.
 
