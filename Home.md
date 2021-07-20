@@ -1,6 +1,6 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-### Now available for Spigot, Paper, BungeeCord and Waterfall
+### ⭐  Now available for Spigot, Paper, BungeeCord and Waterfall
 ### Take control of your network traffic
 **NetworkInterceptor** detects and (optionally) blocks outgoing network connections that you might choose not to allow. Examples of the network connections it can detect:​
 - Generally required:
