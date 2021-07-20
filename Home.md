@@ -53,18 +53,18 @@
 
 ### Version Support
 **NetworkInterceptor 3.0.0** is certified for
-- **Spigot** **1.17.1**
-- **Paper** **1.17.1**
+- **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
+- **Paper** **1.16.5**, **1.17.x**
 - **BungeeCord** **1596**
 - **Waterfall** **1.17-448**
 
-**NetworkInterceptor 2.0.0** is certified for
+**NetworkInterceptor 2.0.0** was certified for
 - **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
 - **Paper** **1.16.5**, **1.17.x**
 
 See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
 
-**NetworkInterceptor** may or may not work on previous Spigot releases or other non-Spigot variants.
+**NetworkInterceptor** may or may not work on previous Spigot or Paper releases, or other non-Spigot variants.
 
 &#128681; Only certified releases are supported.
 
