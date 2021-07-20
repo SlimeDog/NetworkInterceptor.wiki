@@ -1,8 +1,7 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-### Overview
-
-## Take control of your network traffic
+### Now available for Spigot, Paper, BungeeCord and Waterfall
+### Take control of your network traffic
 **NetworkInterceptor** detects and (optionally) blocks outgoing network connections that you might choose not to allow. Examples of the network connections it can detect:​
 - Generally required:
   - player authentication (Mojang)
@@ -53,13 +52,15 @@
 ***
 
 ### Version Support
+**NetworkInterceptor 3.0.0** is certified for
+- **Spigot** **1.17.1**
+- **Paper** **1.17.1**
+- **BungeeCord** **1596**
+- **Waterfall** **1.17-448**
+
 **NetworkInterceptor 2.0.0** is certified for
 - **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
 - **Paper** **1.16.5**, **1.17.x**
-<!--
-- **BungeeCord** **1594**
-- **Waterfall** **1.17-444**
--->
 
 See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
 
