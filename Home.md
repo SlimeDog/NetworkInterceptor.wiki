@@ -53,8 +53,8 @@
 
 ### Version Support
 **NetworkInterceptor 3.0.0** is certified for
-- **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
-- **Paper** **1.16.5**, **1.17.x**
+- **Spigot** **1.17.1**
+- **Paper** **1.17.1**
 - **BungeeCord** **1596**
 - **Waterfall** **1.17-448**
 
