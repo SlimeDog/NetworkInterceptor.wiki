@@ -1,23 +1,23 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-### Compatibility issue
+### Compatibility issues
 
-:warning: **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager, and disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
+⚠️ **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installs its own security manager, which cannot be overridden, so only the proxy-selector method can be enabled. The proxy-selector method does not detect as many connection attempts as the security-manager method. For best results, **[Waterfall](https://paper.readthedocs.io/en/latest/waterfall/index.html)** is the recommended alternative.
+
+⚠️ **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager, and disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
 
 ### Dependencies
 
 None
 
-<!--
 ### Certification platforms for NetworkInterceptor 3.0.0
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td></tr>
-<tr><td> 2021-07-xx </td><td> 16.0.1 </td><td> 1.17.1-3172 </td><td> 1.17.1-90 </td><td><b>1595</b></td><td><b>445</b></td></tr>
+<tr><td> 2021-07-20 </td><td> 16.0.1 </td><td> 1.17.1-3188 </td><td> 1.17.1-119 </td><td><b>1596</b></td><td><b>448</b></td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
--->
 
 ### Certification platforms for NetworkInterceptor 2.0.0
 
