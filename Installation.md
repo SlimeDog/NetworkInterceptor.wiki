@@ -6,9 +6,9 @@
 
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
 
-* Verify that your server is running a compatible version of Spigot or Paper. See [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support).
+* Verify that your server is running a compatible version of Spigot or Paper or BungeeCord or Waterfall. See [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support).
 * Review the release documentation to identify configuration changes.
-* Download the latest **NetworkInterceptor** jar file.
+* Download the latest **NetworkInterceptor** jar file. :star: **_The same download works for Spigot or Paper or BungeeCord or Waterfall._**
 * Stop the server.
 * Remove any previous **NetworkInterceptor** jar file.
 * Move the new **NetworkInterceptor** jar file into the <u>_plugins/_</u> directory.
