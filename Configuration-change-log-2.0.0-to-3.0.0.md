@@ -33,11 +33,17 @@
 > # * Should not be incompatible with anything
 54a55
 >   truncate-file-on-start: true
-74,75c75
+74,78c75,78
 < # If LuckPerms is installed, we recommend listing it as a trusted plugin,
 < # to simplify configuration.
+< trusted-plugins:
+<   - none
+<   # LuckPerms
 ---
 > # If LuckPerms is installed, we recommend listing it as a trusted plugin, to simplify configuration.
+> # Remove [] on the next line, and add the following line (without the # comment).
+> # - LuckPerms
+> trusted-plugins: []
 81c81,82
 < # Entries should be lowercase
 ---
@@ -55,7 +61,6 @@
 ```
 < NetworkInterceptor 2.0.0 sample-allow-config.yml
 > NetworkInterceptor 3.0.0 sample-allow-config.yml
-15,18c15,18
 < #   - Installs a custom SecurityManager into the server
 < #   - Will intercept all outgoing network requests
 < #   - May be incompatible with other plugins which install a security manager
@@ -77,6 +82,14 @@
 > # * Should not be incompatible with anything
 54a55
 >   truncate-file-on-start: true
+75,77c76,78
+< trusted-plugins:
+<   - none
+<   # LuckPerms
+---
+> # Remove [] on the next line, and add the following line (without the # comment).
+> # - LuckPerms
+> trusted-plugins: []
 109c110
 <   # bStats metrics service
 ---
