@@ -18,7 +18,7 @@ None
 </table>
 
 &#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release, and **Spigot** or **Paper** release, before proceeding.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 ### Certification platforms for NetworkInterceptor 2.0.0
 
