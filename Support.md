@@ -9,7 +9,7 @@ open an [issue](https://github.com/SlimeDog/NetworkInterceptor/issues) and follo
 We will address it quickly, and GitHub provides clear, threaded issue tracking.
 
 &#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release, and **Spigot** or **Paper** release before proceeding.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 ### Help understanding features, installation, and configuration
 
