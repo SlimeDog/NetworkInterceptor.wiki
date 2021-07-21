@@ -8,8 +8,8 @@ if your question or issue is not addressed here on The Wiki,
 open an [issue](https://github.com/SlimeDog/NetworkInterceptor/issues) and follow the templates.
 We will address it quickly, and GitHub provides clear, threaded issue tracking.
 
-&#128681; Only [certified releases](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) are supported.
-Please update to a certified **NetworkInterceptor** and **Spigot** or **Paper** release before proceeding.
+&#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release, and **Spigot** or **Paper** release before proceeding.
 
 ### Help understanding features, installation, and configuration
 
