@@ -2,8 +2,6 @@
 
 ### Futures
 
-We are currently working on a BungeeCord/Waterfall implementation. Available mid-July 2021.<!--
 No additional **NetworkInterceptor** functionality is planned at present, but ideas are always welcome.
--->
 
 Feature requests may be created on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/issues).
