@@ -14,7 +14,7 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td></tr>
-<tr><td> 2021-07-20 </td><td> 16.0.2 </td><td> 1.17.1-3188 </td><td> 1.17.1-119 </td><td>1596</td><td>448</td></tr>
+<tr><td> 2021-07-20 </td><td> 16.0.2 </td><td> 1.17.1-3188 </td><td> 1.17.1-119 </td><td>1.17-1596</td><td>1.17-448</td></tr>
 </table>
 
 &#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
