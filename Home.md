@@ -55,7 +55,7 @@
 **NetworkInterceptor 3.0.0** is certified for
 - **Spigot** **1.17.1**
 - **Paper** **1.17.1**
-- **BungeeCord** **1596**
+- **BungeeCord** **1.17-1596**
 - **Waterfall** **1.17-448**
 
 **NetworkInterceptor 2.0.0** was certified for
