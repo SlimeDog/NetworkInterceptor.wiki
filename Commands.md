@@ -12,3 +12,11 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <tr><td> networkinterceptor reload</a></td>     <td>Reload the configuration</td><td> networkinterceptor.reload</td></tr>
 </table>
 Tab-completion is implemented for all commands.
+
+### Command aliases
+<table>
+<tr><td><b>platform</b></td> <td><b>alias</b></td></tr>
+<tr><td>Spigot/Paper</a></td>         <td>ni</td></tr>
+<tr><td>Bungee/Waterfall</a></td>     <td>nib</td></tr>
+</table>
+
