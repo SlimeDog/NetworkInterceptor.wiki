@@ -2,6 +2,8 @@
 
 ### Installation
 
+**NetworkInterceptor** is a universal plugin. The same plugin version runs on all platforms: Spigot and Paper servers, and BungeeCord and Waterfall proxies. The plugin must be installed on all network components that you wish to protect, both proxies and servers.
+
 ⚠️ If upgrading from a previous **NetworkInterceptor** version, significant configuration changes are required. See [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration) for details.
 
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
