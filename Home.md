@@ -1,6 +1,6 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-### ⭐  Now available for Spigot, Paper, BungeeCord and Waterfall
+### ⭐  Now available for Spigot, Paper, BungeeCord, Waterfall, and Velocity
 ### Take control of your network traffic
 **NetworkInterceptor** detects and (optionally) blocks outgoing network connections that you might choose not to allow. Examples of the network connections it can detect:​
 - Generally required:
@@ -55,7 +55,17 @@
 ***
 
 ### Version Support
-**NetworkInterceptor 3.0.0** is certified for
+**NetworkInterceptor 3.1.2** is certified for
+- **Spigot** **1.17.1**
+- **Paper** **1.17.1**
+- **BungeeCord** **1.17-1598**
+- **Waterfall** **1.17-448**
+- **Velocity** **3.0.0**
+
+&#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
+**NetworkInterceptor 3.0.0** was certified for
 - **Spigot** **1.17.1**
 - **Paper** **1.17.1**
 - **BungeeCord** **1.17-1596**
@@ -68,9 +78,6 @@
 See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
 
 **NetworkInterceptor** may or may not work on previous Spigot or Paper releases, or other non-Spigot variants.
-
-&#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 ***
 
