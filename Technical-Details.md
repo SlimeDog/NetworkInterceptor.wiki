@@ -12,15 +12,22 @@
 
 None
 
+### Certification platforms for NetworkInterceptor 3.1.2
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
+<tr><td> 2021-07-29 </td><td> 16.0.2 </td><td> 1.17.1-3205 </td><td> 1.17.1-137 </td><td>1.17-1598</td><td>1.17-448</td><td>3.0.1-b52</td></tr>
+</table>
+
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
 ### Certification platforms for NetworkInterceptor 3.0.0
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td></tr>
 <tr><td> 2021-07-20 </td><td> 16.0.2 </td><td> 1.17.1-3188 </td><td> 1.17.1-119 </td><td>1.17-1596</td><td>1.17-448</td></tr>
 </table>
-
-&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 ### Certification platforms for NetworkInterceptor 2.0.0
 
