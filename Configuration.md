@@ -2,12 +2,15 @@
 
 ### Configuration
 
+⚠️ If upgrading from **NetworkInterceptor** 3.0.0 to 3.1.2, there two new allowed targets, to support DNS-lookup for proxies.
+See the [change log](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-3.0.0-to-3.1.2).
+
+⚠️ If upgrading from **NetworkInterceptor** 2.0.0 to 3.0.0, there is only one substantive change (and many changes to comments).
+See the [change log](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-2.0.0-to-3.0.0).
+
 ⚠️ If upgrading from **NetworkInterceptor** 1.0 to 2.0.0, significant configuration changes are required.
 These changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
 See the [change log](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-1.0-to-2.0.0).
-
-If upgrading from **NetworkInterceptor** 2.0.0 to 3.0.0, there is only one substantive change (and many changes to comments).
-See the [change log](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-2.0.0-to-3.0.0).
 
 The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml). Sample configuration files are provided for [allow mode](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/sample-allow-config.yml) and [deny mode](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/sample-deny-config.yml).
 
@@ -25,7 +28,8 @@ The configuration options may be changed to reflect your preferences
 <tr><td> blocking.enabled </td><td> false </td><td> In deny mode, block connections to listed targets. In allow mode, block connections to unlisted targets. </td></tr>
 <tr><td> mapping.enabled </td><td> true </td><td> Map IP addresses to preceding FQDN within the configured time. </td></tr>
 <tr><td> mapping.timer </td><td> 1000 </td><td> Time in milliseconds for mapping to occur. </td></tr>
-<tr><td> trusted-plugins </td><td> none </td><td> List plugins whose connections should be trusted. </td></tr>
+<tr><td> trusted-plugins </td><td> none </td><td> List plugins whose connections should be trusted.<br>
+⚠️ Velocity may require lowercase plugin names.</td></tr>
 <tr><td> targets </td><td> none </td><td> In deny mode, the list of targets that will be blocked. In allow mode, the list of targets that will be allowed. </td></tr>
 </table>
 
