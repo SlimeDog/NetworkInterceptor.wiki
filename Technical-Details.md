@@ -34,8 +34,6 @@ Please update to the latest certified **NetworkInterceptor** release and platfor
 <tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.13.2-2148-c </td></tr>
 </table>
 
-&#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
-
 ### Files in plugins/NetworkInterceptor/
 
 <table>
