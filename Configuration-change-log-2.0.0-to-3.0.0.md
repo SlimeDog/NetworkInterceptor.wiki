@@ -61,6 +61,7 @@
 ```
 < NetworkInterceptor 2.0.0 sample-allow-config.yml
 > NetworkInterceptor 3.0.0 sample-allow-config.yml
+15,18c15,18
 < #   - Installs a custom SecurityManager into the server
 < #   - Will intercept all outgoing network requests
 < #   - May be incompatible with other plugins which install a security manager
