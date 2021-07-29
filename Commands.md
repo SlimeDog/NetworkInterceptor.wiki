@@ -18,5 +18,6 @@ Tab-completion is implemented for all commands.
 <tr><td><b>platform</b></td> <td><b>alias</b></td></tr>
 <tr><td>Spigot/Paper</a></td>         <td>ni</td></tr>
 <tr><td>Bungee/Waterfall</a></td>     <td>nib</td></tr>
+<tr><td>Velocity</a></td>             <td>niv</td></tr>
 </table>
 
