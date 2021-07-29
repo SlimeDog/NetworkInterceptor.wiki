@@ -15,7 +15,7 @@ Initial installation should always be performed first on a test server, in order
 * Remove any previous **NetworkInterceptor** jar file.
 * Move the new **NetworkInterceptor** jar file into the <u>_plugins/_</u> directory.
 * If the first **NetworkInterceptor** install
-  * Start the server to generate the default configuration and message files.
+  * Start the server to generate the default configuration file.
   * Stop the server.
 * Edit the configuration file to suit your needs. If configuration changes are listed in the release documentation, make appropriate changes to the existing configuration file. See [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration).
 * Start the server.
