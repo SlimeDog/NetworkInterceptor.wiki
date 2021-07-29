@@ -2,6 +2,10 @@
 
 ### Futures
 
+[Velocity support](https://github.com/SlimeDog/NetworkInterceptor/issues/13) is in development. Soon...
+
+<!--
 No additional **NetworkInterceptor** functionality is planned at present, but ideas are always welcome.
+-->
 
 Feature requests may be created on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/issues).
