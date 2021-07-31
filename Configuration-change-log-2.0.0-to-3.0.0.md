@@ -7,7 +7,7 @@
 <tr><td> logging.truncate-file-on-start </td><td> true </td><td> Truncate the intercept log on server start-up &#128681; Added in 3.0.0 </td></tr>
 </table>
 
-### config.yml / sample-deny-yml
+### config.yml / sample-deny-config.yml
 ```
 < NetworkInterceptor 2.0.0 config.yml
 > NetworkInterceptor 3.0.0 config.yml
