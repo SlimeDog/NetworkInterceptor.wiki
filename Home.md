@@ -116,4 +116,4 @@ Please provide an equivalent script for Windows. We will publish it here, with t
 
 ***
 
-And we'll never forget: NetworkInterceptor 1.0 was made with ❤️ by Luck. All credit for the original design and implementation belong to him.
+And we'll never forget: NetworkInterceptor 1.0 was made with ❤️ by Luck. All credit for the original design and implementation belongs to him.
