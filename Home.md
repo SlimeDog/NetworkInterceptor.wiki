@@ -113,3 +113,5 @@ grep --text -e Intercepted -e Blocked ${INTERCEPT_LOG_FILE} | sed -e 's/.*Interc
 
 #### Windows
 Please provide an equivalent script for Windows. We will publish it here, with thanks and credit.
+
+And we'll never forget: NetworkInterceptor 1.0 was made with ❤️ by Luck. All credit for the original design and implementation belong to him.
