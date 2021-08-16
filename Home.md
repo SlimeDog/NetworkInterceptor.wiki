@@ -81,6 +81,7 @@ See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Tech
 
 ***
 
+<!--
 ### Metrics
 By default, **NetworkInterceptor** collects and transmits anonymous statistics to **bStats**.
 These data include:
@@ -99,6 +100,7 @@ We appreciate these usage statistics, and hope that you will leave them enabled.
 All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/NetworkInterceptor/11822)**.
 
 ***
+-->
 
 ### Bonus script
 
