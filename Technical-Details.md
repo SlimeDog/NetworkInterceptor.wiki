@@ -19,6 +19,9 @@ None
 <tr><td> 2021-08-17 </td><td> 16.0.2 </td><td> 1.17.1-3219 </td><td> 1.17.1-189 </td><td>1.17-1598</td><td>1.17-448</td><td>3.0.0</td></tr>
 </table>
 
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
 <!--
 ### Certification platforms for NetworkInterceptor 3.1.2
 
@@ -26,10 +29,6 @@ None
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
 <tr><td> 2021-07-29 </td><td> 16.0.2 </td><td> 1.17.1-3205 </td><td> 1.17.1-137 </td><td>1.17-1598</td><td>1.17-448</td><td>3.0.0</td></tr>
 </table>
--->
-
-&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 ### Certification platforms for NetworkInterceptor 3.0.0
 
@@ -49,6 +48,7 @@ Please update to the latest certified **NetworkInterceptor** release and platfor
 <tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.14.4-2502-b </td></tr>
 <tr><td> 2021-07-07 </td><td> 11.0.11 </td><td> 1.13.2-2148-c </td></tr>
 </table>
+-->
 
 ### Files in plugins/NetworkInterceptor/
 
