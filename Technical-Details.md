@@ -12,7 +12,7 @@
 
 None
 
-### Certification platforms for NetworkInterceptor 3.1.4
+### Certification platforms for NetworkInterceptor 3.1.5
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
