@@ -12,6 +12,17 @@
 
 None
 
+### Certification platforms for NetworkInterceptor 3.1.4
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
+<tr><td> 2021-10-10 </td><td> 16.0.2 </td><td> 1.17.1-3257 </td><td> 1.17.1-325 </td><td>1.17-1607</td><td>1.17-451</td><td>3.0.0</td></tr>
+</table>
+
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
+<!--
 ### Certification platforms for NetworkInterceptor 3.1.3
 
 <table>
@@ -22,7 +33,6 @@ None
 &#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
 Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
-<!--
 ### Certification platforms for NetworkInterceptor 3.1.2
 
 <table>
