@@ -5,7 +5,7 @@ or incorporated directly into the existing documentation.
 
 ### Are there an incompatibilities with other plugins?
 
-⚠️ Prior to 1.17-1605, **BungeeCord** installed its own security manager, which could not be overridden, so only the proxy-selector method could be enabled. Later builds work fine.
+⚠️ Prior to 1.17-1605, **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installed its own security manager, which could not be overridden, so only the proxy-selector method could be enabled. Later builds work fine.
 <!--
 ⚠️ **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installs its own security manager, which cannot be overridden, so only the proxy-selector method can be enabled. The proxy-selector method does not detect as many connection attempts as the security-manager method. For best results, **[Waterfall](https://paper.readthedocs.io/en/latest/waterfall/index.html)** is the recommended alternative.
 -->
