@@ -19,7 +19,7 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
-<tr><td> 2021-11-30 </td><td> 17.0.1 </td><td> 1.18-3332 </td><td> <i>pending</i> </td><td>1.18-1615</td><td>1.18-460</td><td>3.1.0</td></tr>
+<tr><td> 2021-11-30 </td><td> 17.0.1 </td><td> 1.18-3332   </td><td> 1.18-10    </td><td>1.18-1615</td><td>1.18-460</td><td>3.1.0</td></tr>
 <tr><td> 2021-10-10 </td><td> 16.0.2 </td><td> 1.17.1-3257 </td><td> 1.17.1-325 </td><td>1.17-1607</td><td>1.17-451</td><td>3.0.0</td></tr>
 </table>
 
