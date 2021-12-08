@@ -60,7 +60,7 @@
 ### Version Support
 **NetworkInterceptor 3.1.5** is certified for
 - **Spigot** **1.17.1** and **1.18**
-- **Paper** **1.17.1**
+- **Paper** **1.17.1** and **1.18**
 - **BungeeCord** **1.17-1615**
 - **Waterfall** **1.17-460**
 - **Velocity** **3.1.0**
