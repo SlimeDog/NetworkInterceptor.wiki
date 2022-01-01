@@ -1,6 +1,6 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-⚠️ There two new allowed targets in **NetworkInterceptor** 3.1.2 to support DNS-lookup for proxies. These changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
+⚠️ There two new allowed targets in **NetworkInterceptor** 3.1.5 to support DNS-lookup for proxies. These changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
 
 ### sample-allow-config.yml
 ```
