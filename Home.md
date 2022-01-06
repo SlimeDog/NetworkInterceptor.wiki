@@ -21,6 +21,8 @@
 
 ### Compatibility issues
 
+⚠️ We are aware that SecurityManager is terminally deprecated in Java 17, and is scheduled for deletion in a future version of Java, most likely Java 18. As of this posting, the security-manager method functions correctly. We will address [this issue](https://github.com/SlimeDog/NetworkInterceptor/issues/16) when the time comes.
+
 ⚠️  **UPDATE:** Prior to 1.17-1605, **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installed its own security manager, which could not be overridden, so only the proxy-selector method could be enabled. Later builds work fine.
 <!--
 **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installs its own security manager, which cannot be overridden, so only the proxy-selector method can be enabled. The proxy-selector method does not detect as many connection attempts as the security-manager method. For best results, **[Waterfall](https://paper.readthedocs.io/en/latest/waterfall/index.html)** is the recommended alternative.
