@@ -23,7 +23,8 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
-<tr><td> 2022-01-01 </td><td> 17.0.1 </td><td> 1.18.1-3385 </td><td> 1.18.1-121 </td><td> 1.18-1627 </td><td> 1.18-474 </td><td> 3.1.1-98 </td></tr>
+<tr><td> 2022-03-05 </td><td> 17.0.2 </td><td> 1.18.2-3450 </td><td>            </td><td> 1.18-1633 </td><td> 1.18-480 </td><td> 3.1.2-115 </td></tr>
+<tr><td> 2022-01-01 </td><td> 17.0.1 </td><td> 1.18.1-3385 </td><td> 1.18.1-121 </td><td> 1.18-1627 </td><td> 1.18-474 </td><td> 3.1.1-98  </td></tr>
 </table>
 
 ### Certification platforms for NetworkInterceptor 3.1.5
