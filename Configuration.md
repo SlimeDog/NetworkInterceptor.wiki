@@ -16,8 +16,10 @@ See the [change log](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configu
 ⚠️ Configuration changes must be performed manually; **NetworkInterceptor** does not change the files automatically.
 
 The [current default configuration file](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml). Sample configuration files are provided for [allow mode](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/sample-allow-config.yml) and [deny mode](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/sample-deny-config.yml).
-
 The configuration options may be changed to reflect your preferences
+
+
+### Configuration parameters
 <table>
 <tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>description</b></td></tr>
 <tr><td> methods </td><td> security-manager<br>proxy-selector </td><td> Either or both may be enabled. Both are recommended.<br>
