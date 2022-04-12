@@ -84,7 +84,7 @@ Please update to the latest certified **NetworkInterceptor** release and platfor
 
 See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
 
-**NetworkInterceptor** may or may not work on previous Spigot or Paper releases, or other non-Spigot variants.
+**NetworkInterceptor** will not be back ported to support previous Spigot/Paper releases, or other non-Spigot variants. Please don't ask.
 
 ***
 
