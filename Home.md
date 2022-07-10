@@ -32,7 +32,7 @@ This specification was verified to be compatible with Java 17.0.1, as well.
 
 ⚠️ **[AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/)** installs its own custom security manager, and disables itself when it encounters the **NetworkInterceptor** security manager. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
 
-⚠️ **[LagMonitor](https://www.spigotmc.org/resources/lagmonitor.21348/)** installs its own custom security manager, by default. Only one custom security manager may be enabled. The **LagMonitor** security manager can be disabled in plugins/LagMonitor/config.yml. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
+⚠️ **[LagMonitor](https://www.spigotmc.org/resources/lagmonitor.21348/)** installs its own custom security manager, by default. Only one custom security manager may be enabled. The **LagMonitor** security manager can be disabled in `plugins/LagMonitor/config.yml`. **NetworkInterceptor** can run without the custom security manager enabled, but connection detection is greatly reduced.
 
 <!--
 # NetworkInterceptor was conceived when FQDNs (fully-qualified domain names) were
