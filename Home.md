@@ -63,11 +63,11 @@ This specification was verified to be compatible with Java 17.0.1, as well.
 
 ### Version Support
 **NetworkInterceptor 3.2.1** was certified for
-- **Spigot** **1.18.1** and **1.18.2** and **1.19.x**
-- **Paper** **1.18.1** and **1.18.2** and **1.19.x**
-- **BungeeCord** **1.18-1633** and **1.19-1644**
-- **Waterfall** **1.18-480** and **1.19-497** 
-- **Velocity** **3.1.2-161**
+- **Spigot** **1.18.2** and **1.19.2**
+- **Paper** **1.18.2** and **1.19.2**
+- **BungeeCord** **1.18-1633** and **1.19-1656**
+- **Waterfall** **1.18-480** and **1.19-500** 
+- **Velocity** **3.1.2-169**
 
 &#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
 Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
