@@ -23,6 +23,7 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
+<tr><td> 2022-12-07 </td><td> 19     </td><td> 1.19.3      </td><td> </td><td> </td><td> </td><td> </td></tr>
 <tr><td> 2022-08-06 </td><td> 17.0.4 </td><td> 1.19.2      </td><td> 1.19.2     </td><td> 1.19-1656 </td><td> 1.19-500 </td><td> 3.1.2-169 </td></tr>
 <tr><td> 2022-07-28 </td><td> 17.0.4 </td><td> 1.19.1      </td><td> 1.19.1     </td><td> 1.19-1656 </td><td> 1.19-499 </td><td> 3.1.2-162 </td></tr>
 <tr><td> 2022-06-07 </td><td> 17.0.2 </td><td> 1.19        </td><td> 1.19       </td><td> 1.19-1644 </td><td> 1.19-497 </td><td> 3.1.2-161 </td></tr>
