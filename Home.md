@@ -63,7 +63,7 @@ This specification was verified to be compatible with Java 17.0.1 (and later), J
 
 ### Version Support
 **NetworkInterceptor 3.2.1** was certified for
-- **Spigot** **1.18.2** and **1.19.2**
+- **Spigot** **1.18.2** and **1.19.2** and **1.19.3**
 - **Paper** **1.18.2** and **1.19.2**
 - **BungeeCord** **1.18-1633** and **1.19-1656**
 - **Waterfall** **1.18-480** and **1.19-500** 
