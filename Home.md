@@ -62,27 +62,10 @@ This specification was verified to be compatible with Java 17.0.1 (and later), J
 ***
 
 ### Version Support
-**NetworkInterceptor 3.2.1** was certified for
-- **Spigot** **1.18.2** and **1.19.2** and **1.19.3**
-- **Paper** **1.18.2** and **1.19.2**
-- **BungeeCord** **1.18-1633** and **1.19-1656**
-- **Waterfall** **1.18-480** and **1.19-500** 
-- **Velocity** **3.1.2-169**
+See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for a list of certified versions and platforms.
 
 &#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
 Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
-
-**NetworkInterceptor 3.0.0** was certified for
-- **Spigot** **1.17.1**
-- **Paper** **1.17.1**
-- **BungeeCord** **1.17-1596**
-- **Waterfall** **1.17-448**
-
-**NetworkInterceptor 2.0.0** was certified for
-- **Spigot** **1.13.2**, **1.14.4**, **1.15.2**, **1.16.5**, **1.17.x**
-- **Paper** **1.16.5**, **1.17.x**
-
-See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for more information.
 
 **NetworkInterceptor** will not be back ported to support previous Spigot/Paper releases, or other non-Spigot variants. Please don't ask.
 
