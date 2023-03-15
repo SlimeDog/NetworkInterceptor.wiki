@@ -1,6 +1,6 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
-Dependencies were updated, which does not affect functionality. Some comments were changed, for clarity and consistency going forward.
+Dependencies were updated, which does not affect functionality. Some comments were changed, for clarity and consistency going forward. Finally, a few cloud proxy IP addresses were added to the `allow` sample.
 
 #### config.yml
 ```
