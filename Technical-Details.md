@@ -19,11 +19,11 @@ This specification was verified to be compatible with Java 17.0.1 (and later), J
 
 None
 
-### Certification platforms for NetworkInterceptor 3.3.0
+### Certification platforms for NetworkInterceptor 3.3.3
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
-<tr><td> 2023-03-15 </td><td> 19     </td><td> 1.19.4-3681 </td><td> _pending_  </td><td> 1.19-1686 </td><td> 1.19-514  </td><td> 3.2.0-237 </td></tr>
+<tr><td> 2023-03-19 </td><td> 19     </td><td> 1.19.4-3686 </td><td> 1.19.4-462 </td><td> 1.19-1686 </td><td> 1.19-515  </td><td> 3.2.0-243 </td></tr>
 </table>
 
 ### Certification platforms for NetworkInterceptor 3.2.1
