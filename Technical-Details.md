@@ -38,6 +38,10 @@ None
 <tr><td> 2022-01-01 </td><td> 17.0.1 </td><td> 1.18.1-3385 </td><td> 1.18.1-121 </td><td> 1.18-1627 </td><td> 1.18-474 </td><td> 3.1.1-98  </td></tr>
 </table>
 
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
+<!--
 ### Certification platforms for NetworkInterceptor 3.1.5
 
 <table>
@@ -46,10 +50,6 @@ None
 <tr><td> 2021-10-10 </td><td> 16.0.2 </td><td> 1.17.1-3257 </td><td> 1.17.1-325 </td><td>1.17-1607</td><td>1.17-451</td><td>3.0.0</td></tr>
 </table>
 
-&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
-
-<!--
 ### Certification platforms for NetworkInterceptor 3.1.3
 
 <table>
