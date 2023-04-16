@@ -9,6 +9,7 @@
 &nbsp;&nbsp; ▫ [change log 1.0 to 2.0.0](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration-change-log-1.0-to-2.0.0)<br>
 -->
 ▪ [Localization](https://github.com/SlimeDog/NetworkInterceptor/wiki/Localization)<br>
+&nbsp;&nbsp; ▫ [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes)<br>
 ▪ [Commands & Perms](https://github.com/SlimeDog/NetworkInterceptor/wiki/Commands)<br><!-- 
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/NetworkInterceptor/wiki/Commands:-reload)<br> -->
 ▪ [Sample Use Cases](https://github.com/SlimeDog/NetworkInterceptor/wiki/Sample-Use-Cases)<br>
