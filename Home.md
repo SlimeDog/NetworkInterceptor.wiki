@@ -23,7 +23,7 @@
 
 ⚠️ SecurityManager was terminally deprecated in Java 17. This affects NetworkInterceptor on all platforms. Fortunately, the issue is easily resolved, without change to NetworkInterceptor. Add the following specification to server/proxy start-up
 `java -Djava.security.manager=allow`.
-This specification was verified to be compatible with Java 17.0.1 (and later), Java 18, and Java 19.
+This specification was verified to be compatible with Java 17.0.1 (and later), Java 18, and Java 19, and Java 20.
 
 <!--
 ⚠️  **UPDATE:** Prior to 1.17-1605, **[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/)** installed its own security manager, which could not be overridden, so only the proxy-selector method could be enabled. Later builds work fine.
