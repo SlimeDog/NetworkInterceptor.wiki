@@ -23,15 +23,22 @@ None
 
 <table>
 <tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
-<tr><td> 3.4.0 </td><td> 2023-06-12 </td><td> 20.0.1  </td><td> 1.20.1-3799 </td><td> pending     </td><td> 1.20-1709 </td><td> 1.19-532  </td><td> 3.2.0-258 </td></tr>
-<tr><td> 3.4.0 </td><td> 2023-06-07 </td><td> 20.0.1  </td><td> 1.20-3766   </td><td> 1.20-10     </td><td> 1.20-1709 </td><td> 1.19-532  </td><td> 3.2.0-258 </td></tr>
+<tr><td> 3.4.0 </td><td> 2023-07-20 </td><td> 20.0.1  </td><td> 1.20.1-3836 </td><td> 1.20.1-84   </td><td> 1.20-1709 </td><td> 1.19-532  </td><td> 3.2.0-258 </td></tr>
+<!--
+<tr><td> 3.4.0 </td><td> 2023-06-07 </td><td> 20.0.1  </td><td> 1.20-3766   </td><td> 1.20-10     </td><td> 1.20-1709 </td><td> 1.19-532 
+</td><td> 3.2.0-258 </td></tr>
+-->
 <tr><td> 3.3.3 </td><td> 2023-03-19 </td><td> 19     </td><td> 1.19.4-3686 </td><td> 1.19.4-462 </td><td> 1.19-1686 </td><td> 1.19-515  </td><td> 3.2.0-243 </td></tr>
+<!--
 <tr><td> 3.2.1 </td><td> 2022-12-07 </td><td> 19     </td><td> 1.19.3      </td><td> 1.19.3     </td><td> 1.19-x    </td><td> 1.19-x   </td><td> 3.2.0-x   </td></tr>
 <tr><td> 3.2.1 </td><td> 2022-08-06 </td><td> 17.0.4 </td><td> 1.19.2      </td><td> 1.19.2     </td><td> 1.19-1656 </td><td> 1.19-500 </td><td> 3.1.2-169 </td></tr>
 <tr><td> 3.2.1 </td><td> 2022-07-28 </td><td> 17.0.4 </td><td> 1.19.1      </td><td> 1.19.1     </td><td> 1.19-1656 </td><td> 1.19-499 </td><td> 3.1.2-162 </td></tr>
 <tr><td> 3.2.1 </td><td> 2022-06-07 </td><td> 17.0.2 </td><td> 1.19        </td><td> 1.19       </td><td> 1.19-1644 </td><td> 1.19-497 </td><td> 3.1.2-161 </td></tr>
+-->
 <tr><td> 3.2.1 </td><td> 2022-03-06 </td><td> 17.0.2 </td><td> 1.18.2-3450 </td><td> 1.18.2-216 </td><td> 1.18-1633 </td><td> 1.18-480 </td><td> 3.1.2-115 </td></tr>
+<!--
 <tr><td> 3.2.1 </td><td> 2022-01-01 </td><td> 17.0.1 </td><td> 1.18.1-3385 </td><td> 1.18.1-121 </td><td> 1.18-1627 </td><td> 1.18-474 </td><td> 3.1.1-98  </td></tr>
+-->
 </table>
 
 &#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
