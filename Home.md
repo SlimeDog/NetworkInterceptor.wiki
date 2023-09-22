@@ -64,7 +64,7 @@ This specification was verified to be compatible with Java 17.0.1 (and later), J
 ### Version Support
 See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for a list of certified versions and platforms.
 
-&#128681; Only the latest [certified release](https://github.com/SlimeDog/NetworkInterceptor/wiki#version-support) for each platform is supported.
+&#128681; Only the latest certified release for each platform is supported.
 Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
 
 **NetworkInterceptor** will not be back ported to support previous Spigot/Paper releases, or other non-Spigot variants. Please don't ask.
