@@ -1,6 +1,12 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
 ### ⭐  Now available for Spigot, Paper, BungeeCord, Waterfall, and Velocity
+
+### Version Support
+See [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Version-Support) for a list of certified versions and platforms.
+
+***
+
 ### Take control of your network traffic
 **NetworkInterceptor** detects and (optionally) blocks outgoing network connections that you might choose not to allow. Examples of the network connections it can detect:​
 - Generally required:
@@ -58,16 +64,6 @@ This specification was verified to be compatible with Java 17.0.1 (and later), J
 # - Panilla
 # - PyroWeatherPro
 -->
-
-***
-
-### Version Support
-See [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details) for a list of certified versions and platforms.
-
-&#128681; Only the latest certified release for each platform is supported.
-Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
-
-**NetworkInterceptor** will not be back ported to support previous Spigot/Paper releases, or other non-Spigot variants. Please don't ask.
 
 ***
 
