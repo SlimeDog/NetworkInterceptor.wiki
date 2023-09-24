@@ -1,4 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/NetworkInterceptor/wiki/)<br>
+▪ [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Version-Support)<br>
 ▪ [How It Works](https://github.com/SlimeDog/NetworkInterceptor/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/NetworkInterceptor/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration)<br>
