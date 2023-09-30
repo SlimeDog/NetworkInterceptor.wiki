@@ -1,5 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/NetworkInterceptor/wiki/)<br>
-▪ [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Version-Support)<br>
+▪ [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/NetworkInterceptor/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/NetworkInterceptor/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/NetworkInterceptor/wiki/Configuration)<br>
@@ -15,7 +15,7 @@
 ▪ [Commands & Perms](https://github.com/SlimeDog/NetworkInterceptor/wiki/Commands)<br><!-- 
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/NetworkInterceptor/wiki/Commands:-reload)<br> -->
 ▪ [Sample Use Cases](https://github.com/SlimeDog/NetworkInterceptor/wiki/Sample-Use-Cases)<br>
-▪ [Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Support) &#128681;<br>
+▪ [Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Support)<br>
 ▪ [FAQ](https://github.com/SlimeDog/NetworkInterceptor/wiki/FAQ)<br>
 ▪ [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details)<br>
 ▪ [Futures](https://github.com/SlimeDog/NetworkInterceptor/wiki/Futures)<br>
