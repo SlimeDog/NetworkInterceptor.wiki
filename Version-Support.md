@@ -4,7 +4,8 @@
 
 <table>
 <tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td><td><b>BungeeCord</b></td><td><b>Waterfall</b></td><td><b>Velocity</b></td></tr>
-<tr><td> 3.4.0 </td><td> 2023-09-24 </td><td> 21      </td><td> 1.20.2-3886 </td><td> 1.20.2-197  </td><td> 1.20-1736 </td><td> 1.20-537  </td><td> <i>pending</i> </td></tr>
+<tr><td> 3.4.1 </td><td> 2023-12-09 </td><td> 21.0.1  </td><td> 1.20.4-3966 </td><td> 1.20.4-319  </td><td> 1.20-1777 </td><td> 1.20-556  </td><td> <i>pending</i> </td></tr>
+<tr><td> 3.4.0 </td><td> 2023-09-24 </td><td> 21      </td><td> 1.20.2-3886 </td><td> 1.20.2-197  </td><td> 1.20-1736 </td><td> 1.20-537  </td><td> 3.2.0-396 </td></tr>
 <tr><td> 3.4.0 </td><td> 2023-07-20 </td><td> 20.0.1  </td><td> 1.20.1-3836 </td><td> 1.20.1-84   </td><td> 1.20-1709 </td><td> 1.19-532  </td><td> 3.2.0-258 </td></tr>
 <!--
 <tr><td> 3.4.0 </td><td> 2023-06-07 </td><td> 20.0.1  </td><td> 1.20-3766   </td><td> 1.20-10     </td><td> 1.20-1709 </td><td> 1.19-532 
