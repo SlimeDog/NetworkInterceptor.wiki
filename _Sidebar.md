@@ -20,7 +20,7 @@
 ▪ [Technical Details](https://github.com/SlimeDog/NetworkInterceptor/wiki/Technical-Details)<br>
 ▪ [Futures](https://github.com/SlimeDog/NetworkInterceptor/wiki/Futures)<br>
 
-<a href="https://hangar.papermc.io/SlimeDog/NetworkInterceptor">![download-on-hangar](https://user-images.githubusercontent.com/17748923/187102194-00e910e6-ee8e-42cb-bfe1-d2f9e657ef4b.png)</a><br>
-<a href="https://www.spigotmc.org/resources/53351/">![download-on-spigot](https://user-images.githubusercontent.com/17748923/187102011-b72e0f1d-ba74-4cb2-a69e-46f48cb364b5.png)</a><br>
+<a href="https://hangar.papermc.io/SlimeDog/NetworkInterceptor">![download-hangar](https://github.com/SlimeDog/BiomeRemap/assets/17748923/bab2722d-a1f8-456b-a304-e27a440f45f5)</a><br>
+<a href="https://www.spigotmc.org/resources/53351/">![download-spigot](https://github.com/SlimeDog/BiomeRemap/assets/17748923/49799708-5540-4c85-adb9-1c0dec3e9fa1)</a><br>
 
 <a target="_blank" href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
