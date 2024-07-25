@@ -1,5 +1,7 @@
 ![NetworkInterceptor ▪ Monitor and block outgoing network connections](https://user-images.githubusercontent.com/17748923/124051083-a9324100-d9d0-11eb-9ffd-38440c57a0af.png)
 
+🛑 [End Of Life for SlimeDog/NetworkInterceptor](https://github.com/SlimeDog/NetworkInterceptor/wiki/End-of-Life)
+
 ### ⭐  Available for Spigot, Paper, BungeeCord, and Velocity
 
 ### Version Support
