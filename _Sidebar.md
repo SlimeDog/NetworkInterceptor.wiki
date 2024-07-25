@@ -1,3 +1,4 @@
+[🛑 End Of Life](https://github.com/SlimeDog/NetworkInterceptor/wiki/End-of-Life)<br><br>
 ▪ [Overview](https://github.com/SlimeDog/NetworkInterceptor/wiki/)<br>
 ▪ [Version Support](https://github.com/SlimeDog/NetworkInterceptor/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/NetworkInterceptor/wiki/How-It-Works)<br>
